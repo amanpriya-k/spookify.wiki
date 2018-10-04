@@ -81,11 +81,11 @@ column name | data type | details
  column name  | data type  | details
  -------------|------------|---------------
  `id`         | integer    | not null, primary key
- `followee_id`| integer    | not null
  `follower_id`| integer    | not null
+ `followee_id`| integer    | not null
 
- - indexing on `[:followee_id, :follower_id], unique: true`
- - indexing on `follower_id`
+ - indexing on `[:follower_id, :followee_id], unique: true`
+ - indexing on `followee_id`
 
 ---
 
