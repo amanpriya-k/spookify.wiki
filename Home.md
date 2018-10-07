@@ -1,4 +1,5 @@
 Spotify Full Stack Project!
 
-- [Schema](schema)
+- [MVP List] (mvp-list)
+- [Database Schema](schema)
 - [State Shape](state-shape)
