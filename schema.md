@@ -1,20 +1,12 @@
 # Database Schema
 
-### minimum viable product:
-  - Song/Playlist CRUD
-  - Search
-  - Continuous play while navigating site
-  - Following playlists/Friending users
-  - Bonus: Radio (shuffle play)
-  - Bonus: Explore Page
-
-
 ## `1. users`
 column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `username`        | string    | not null, unique
 `email`           | string    | not null, unique
+`img_url`         | string    | not null
 `password_digest` | string    | not null
 `session_token`   | string    | not null
 
@@ -29,7 +21,7 @@ column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `name`            | string    | not null
-`album_id`        | integer   | not null, foreign key has an album)
+`album_id`        | integer   | not null, foreign key has an album
 
 - indexing on `album_id`
 - indexing on `artist_id`
@@ -41,6 +33,7 @@ column name       | data type | details
 `id`              | integer   | not null, primary key
 `title`           | string    | not null
 `artist_id`       | integer   | not null, foreign key
+`img_url`         | string    | not null
 
 - indexing on `artist_id`
 
@@ -51,6 +44,7 @@ column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `name`            | string    | not null
+`img_url`         | string    | not null
 
 ---
 
@@ -60,6 +54,7 @@ column name | data type | details
 ------------|-----------|---------------
 `id`        | integer   | not null, primary key
 `name`      | string    | not null
+`img_url`   | string    | not null
 
  ---
 
@@ -87,57 +82,33 @@ column name | data type | details
  - indexing on `[:follower_id, :followee_id], unique: true`
  - indexing on `followee_id`
 
----
-
-## `8. followed_artists` (joins table)
-
-column name  | data type  | details
--------------|------------|---------------
-`id`         | integer    | not null, primary key
-`user_id`    | integer    | not null
-`artist_id`  | integer    | not null
-
-- indexing on `[:user_id, :artist_id], unique: true`
-- indexing on `artist_id`
 
 ---
 
-## `9. saved_albums` (joins table)
+## `8. follows` (polymorphic joins table)
 
-column name  | data type  | details
--------------|------------|---------------
-`id`         | integer    | not null, primary key
-`user_id`    | integer    | not null
-`album_id`   | integer    | not null
-
-- indexing on `[:user_id, :album_id], unique: true`
-- indexing on `album_id`
+column name    | data type  | details
+---------------|------------|---------------
+`id`           | integer    | not null, primary key
+`user_id`      | integer    | not null
+`followable_id`  | integer    | not null
+`followable_type`| integer    | not null
 
 
----
-
-## `10. saved_songs` (joins table)
-
-column name  | data type  | details
--------------|------------|---------------
-`id`         | integer    | not null, primary key
-`user_id`    | integer    | not null
-`song_id`   | integer    | not null
-
-
-- indexing on `[:user_id, :song_id], unique: true`
-- indexing on `song_id`
+- indexing on `[:user_id, :followable_id], unique: true`
+- polymorphic association for followed artists and playlists
 
 ---
 
-## `11. followed_playlists` (joins table)
+## `9. saves` (polymorphic joins table)
 
-column name  | data type  | details
--------------|------------|---------------
-`id`         | integer    | not null, primary key
-`user_id`    | integer    | not null
-`playlist_id`   | integer    | not null
+column name    | data type  | details
+---------------|------------|---------------
+`id`           | integer    | not null, primary key
+`user_id`      | integer    | not null
+`saveable_id`  | integer    | not null
+`saveable_type`| integer    | not null
 
 
-- indexing on `[:user_id, :playlist_id], unique: true`
-- indexing on `playlist_id`
+- indexing on `[:user_id, :saveable_id], unique: true`
+- polymorphic association for saved songs and albums
