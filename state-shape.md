@@ -1,4 +1,4 @@
-# State Shape
+  # State Shape
 ``` javascript
 {
   entities {
@@ -7,16 +7,19 @@
         id: 1,
         username: 'riya',
         email: 'riya@gmail.com',
+        imgUrl: 'image.jpg'
       },
       2: {
         id: 2,
         username: 'emma',
         email: 'emma@gmail.com',
+        imgUrl: 'image.jpg'
       },
       3: {
         id: 3,
         username: 'dan',
         email: 'dan@gmail.com',
+        imgUrl: 'image.jpg'
       }
     },
     songs {
@@ -45,143 +48,95 @@
       1: {
         id: 1,
         title: 'How Will You Ynow If You Never Try?',
-        artistId: 1
+        artistId: 1,
+        imgUrl: 'albumImg.jpg'
       },
       2: {
         id: 2,
         title: 'Life',
-        artistId: 2
+        artistId: 2,
+        imgUrl: 'albumImg.jpg'
       }
     },
     artists: {
       1: {
         id: 1,
-        name: 'COIN'
+        name: 'COIN',
+        imgUrl: 'artist.jpg'
       },
       2: {
         id: 2,
-        name: 'Knower'
+        name: 'Knower',
+        imgUrl: 'artist.jpg'
       }
     },
     playlists: {
       1: {
         id: 1,
-        name: 'chill music'
+        name: 'chill music',
+        imgUrl: 'playlist.jpg'
       },
       2: {
         id: 2,
-        name: 'indie stuff'
-      },
-      3: {
-        id: 3,
-        name: 'my favs playlist'
-      }
-    },
-    songsInPlaylists: {
-      1: {
-        id: 1,
-        songId: 3,
-        playlistId: 1
-      }
-      2: {
-        id: 2,
-        songId: 4,
-        playlistId: 1
-      }
-      3: {
-        id: 3,
-        songId: 1,
-        playlistId: 3
-      }
-      4: {
-        id: 4,
-        songId: 1,
-        playlistId: 2
-      }
-      5: {
-        id: 5,
-        songId: 2,
-        playlistId: 2
-      }
-    },
-    userFollows: {
-      1: {
-        id: 1,
-        followerId: 1,
-        followeeId: 2,
-      }
-      2: {
-        id: 2,
-        followerId: 2,
-        followeeId: 1,
-      }
-    },
-    followedArtists: {
-      1: {
-        id: 1,
-        userId: 1,
-        artistId: 2
-      },
-      2: {
-        id: 2,
-        userId: 1,
-        artistId: 1
-      }
-      3: {
-        id: 3,
-        userId: 3,
-        artistId: 2
-      }
-    },
-    savedAlbums: {
-      1: {
-        id: 1,
-        userId: 2,
-        albumId: 1
-      }
-    },
-    savedSongs: {
-      1: {
-        id: 1,
-        userId: 2,
-        songId: 1
-      },
-      2: {
-        id: 2,
-        userId: 2,
-        songId: 2
+        name: 'indie stuff',
+        imgUrl: 'playlist.jpg'
       },
       3: {
         id: 3,
-        userId: 2,
-        songId: 3
+        name: 'my favs playlist',
+        imgUrl: 'playlist.jpg'
+      }
+    },
+    follows: {
+      1: {
+        id: 1,
+        user_id: 1,
+        followable_id: 1,
+        followable_type: 'Artist'
+      },
+      2: {
+        id: 2,
+        user_id: 1,
+        followable_id: 2,
+        followable_type: 'Artist'
+      },
+      3: {
+        id: 3,
+        user_id: 1,
+        followable_id: 1,
+        followable_type: 'Playlist'
       },
       4: {
         id: 4,
-        userId: 2,
-        songId: 4
-      },
-      5: {
-        id: 5,
-        userId: 1,
-        songId: 2
+        user_id: 1,
+        followable_id: 2,
+        followable_type: 'Playlist'
       }
     },
-    followedPlaylists: {
+    saves: {
       1: {
         id: 1,
-        userId: 1,
-        playlistId: 2
+        user_id: 2,
+        saveable_id: 1,
+        saveable_type: 'Song'
       },
       2: {
         id: 2,
-        userId: 2,
-        playlistId: 1
+        user_id: 2,
+        saveable_id: 2,
+        saveable_type: 'Song'
       },
       3: {
         id: 3,
-        userId: 2,
-        playlistId: 2
+        user_id: 2,
+        saveable_id: 1,
+        saveable_type: 'Album'
+      },
+      4: {
+        id: 4,
+        user_id: 2,
+        saveable_id: 2,
+        saveable_type: 'Album'
       }
     }
   },
