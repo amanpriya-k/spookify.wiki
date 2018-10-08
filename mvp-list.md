@@ -15,7 +15,7 @@ Recommend by aA:
   - They can log in and log out
   - Certain features are restricted to logged in/ logged out users
 
-### 3. Display Home Page - Songs, Albums, Artists, Playlists
+### 3. Display Browse Page - Songs, Albums, Artists, Playlists
   - Users can toggle between seeing all songs, albums, artists & playlists
   - Clicking on Albums or Playlists displays the songs in them
   - Clicking on Artists displays their albums
