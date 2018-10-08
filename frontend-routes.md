@@ -19,8 +19,8 @@ The following routes, defined in App, will render the main components.
 - `/signup`
   - `NewUserForm`
 - `/home`
-  - `HomePage`
-    - `HomePageNav` (search / home / library)
+  - `BrowsePage`
+    - `BrowsePageNav` (search / home(browse) / library)
     -  `ArtistIndex`
     -  `AlbumIndex`
     -  `PlaylistIndex`
@@ -41,38 +41,38 @@ The following routes, defined in App, will render the main components.
   - `UserIndex`
 
 ---
-## `home`
+## `browse`
 (all items in 'spotify's database)
 
 
-- `/home/songs/`
+- `/browse/songs/`
   - `SongIndex`
     - `SongIndexItem`
 
 
-- `home/artists`
+- `browse/artists`
   - `ArtistIndex`
 
 
-- `/home/artists/:artistId`
+- `/browse/artists/:artistId`
   - `ArtistIndex`
     - `ArtistIndexItem` (this is a list of albums - I think I would use `AlbumIndex` to display albums by this artist? )
 
 
-- `/home/albums/`
+- `/browse/albums/`
   -  `AlbumIndex`
 
 
-- `/home/albums/:albumId`
+- `/browse/albums/:albumId`
   - `AlbumIndex`
     - `AlbumIndexItem` (this is a list of songs - I think I would use `SongIndex` to display songs in the album? )
 
 
-- `/home/playlists/`
+- `/browse/playlists/`
   -  `PlaylistIndex`
 
 
-- `/home/playlists/:playlistId`
+- `/browse/playlists/:playlistId`
   - `PlaylistIndex`
     -  `PlaylistIndexItem` (this is also a list of songs - I think I would use `SongIndex` to display songs in the playlist? )
 
