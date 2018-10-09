@@ -10,7 +10,7 @@ Components:
 
 The following routes, defined in App, will render the main components.
 
-## general
+## `general`
 
 - `/`
   - `FrontPage` (what's this called? splash? the page before you login!)
