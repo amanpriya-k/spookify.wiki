@@ -30,9 +30,9 @@
   
 ### 7. Production README.md
 
-Bonus:
+## Bonus:
 
-### 8. Queue songs
+### 8. (Bonus) Queue songs
 
-### 9. Radio Play (shuffle songs)
+### 9. (Bonus) Radio Play (shuffle songs)
  
