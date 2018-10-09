@@ -1,6 +1,6 @@
 # Database Schema
 
-## `1. users`
+## `users`
 column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
@@ -16,7 +16,7 @@ column name       | data type | details
 
 ---
 
-## `2. songs`
+## `songs`
 column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
@@ -27,7 +27,7 @@ column name       | data type | details
 - indexing on `artist_id`
 
 ---
-## `3. albums`
+## `albums`
 column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
@@ -39,7 +39,7 @@ column name       | data type | details
 
 ---
 
-## `4. artists`
+## `artists`
 column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
@@ -48,7 +48,7 @@ column name       | data type | details
 
 ---
 
-## `5. playlists`
+## `playlists`
 
 column name | data type | details
 ------------|-----------|---------------
@@ -58,7 +58,7 @@ column name | data type | details
 
  ---
 
-## `6. songs_in_playlists` (joins table)
+## `songs_in_playlists` (joins table)
 
  column name  | data type  | details
  -------------|------------|---------------
@@ -71,7 +71,7 @@ column name | data type | details
 
 ---
 
-## `7. user_follows` (joins table)
+## `user_follows` (joins table)
 
  column name  | data type  | details
  -------------|------------|---------------
@@ -85,7 +85,7 @@ column name | data type | details
 
 ---
 
-## `8. follows` (polymorphic joins table)
+## `follows` (polymorphic joins table)
 
 column name    | data type  | details
 ---------------|------------|---------------
@@ -100,7 +100,7 @@ column name    | data type  | details
 
 ---
 
-## `9. saves` (polymorphic joins table)
+## `saves` (polymorphic joins table)
 
 column name    | data type  | details
 ---------------|------------|---------------
