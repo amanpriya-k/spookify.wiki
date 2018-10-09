@@ -18,7 +18,7 @@ The following routes, defined in App, will render the main components.
   - `SessionForm`
 - `/signup`
   - `NewUserForm`
-- `/home`
+- `/browse`
   - `BrowsePage`
     - `BrowsePageNav` (search / home(browse) / library)
     -  `ArtistIndex`
