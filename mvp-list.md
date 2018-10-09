@@ -24,7 +24,8 @@ A music streaming service in which you can save your favorite songs/albums, foll
 ### 4. Search (2 days - 10/15/2018)
   - Users can search for users, songs, albums, artists, and playlists
   - They are all displayed below search bar
-  - They are all clickable and display the same way as they do in the home/library tabs- Songs play when navigating through site  - Adequate styling
+  - They are all clickable and display the same way as they do in the home/library tabs
+  - Adequate styling
   - Smooth, bug-free navigation
   - Adequate and appropriate seeds to demonstrate the feature
 
