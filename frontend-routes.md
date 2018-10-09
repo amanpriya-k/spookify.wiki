@@ -50,11 +50,11 @@ The following routes, defined in App, will render the main components.
 
 - `/browse/albums/`
   -  `AlbumIndex`
-    - `AlbumIndexItem`
+      - `AlbumIndexItem`
 
 - `/browse/playlists/`
   -  `PlaylistIndex`
-    - `PlaylistIndexItem`
+      - `PlaylistIndexItem`
 
 
 ---
@@ -73,11 +73,11 @@ The following routes, defined in App, will render the main components.
 
 - `/library/albums/`
   -  `AlbumIndex`
-    - `AlbumIndexItem`
+      - `AlbumIndexItem`
 
 - `/library/playlists/`
   -  `PlaylistIndex`
-    - `PlaylistIndexItem`
+      - `PlaylistIndexItem`
 
 
 ---
