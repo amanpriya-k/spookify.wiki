@@ -19,7 +19,7 @@
   - Smooth, bug-free navigation
   - Adequate and appropriate seeds to demonstrate the feature
 
-### 4. Saving to Library - Songs, Albums, Artists, Playlists
+### 4. Saving to Library & Playlist CRUD
   - Users can toggle between seeing songs, albums, artists & playlists in their library
   - User can save songs, albums, tracks, or playlists to their own Library
   - Users can create Playlists and add/remove songs from them
