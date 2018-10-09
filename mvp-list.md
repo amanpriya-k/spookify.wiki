@@ -1,4 +1,5 @@
 ### Minimum Viable Product:
+A music streaming service in which you can save your favorite songs/albums, follow your favorite artists or your friends, and find and create playlists.
 
 ### 1. User Auth - Sign up, log in, log out, create demo user (1 day - 10/10/2018)
   - Users can sign up, and are logged in
