@@ -79,11 +79,11 @@ The following routes, defined in App, will render the main components.
     - `SongIndexItem`
 
 
-- `home/artists`
+- `/library/artists`
   - `ArtistIndex`
 
 
-- `/home/artists/:artistId`
+- `/library/artists/:artistId`
   - `ArtistIndex`
     - `ArtistIndexItem` (this is a list of albums - I think I would use `AlbumIndex`? )
 
@@ -119,7 +119,7 @@ The following routes, defined in App, will render the main components.
   - `SearchComponent`
 
 
-- `search/:input`
+- `/search/:input`
   -  `SongIndex`
   -  `AlbumIndex`
   -  `ArtistIndex`
