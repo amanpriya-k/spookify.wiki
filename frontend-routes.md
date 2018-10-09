@@ -114,8 +114,9 @@ The following routes, defined in App, will render the main components.
 
 
 - `/search/:input`
-  -  `SongIndex`
-  -  `AlbumIndex`
-  -  `ArtistIndex`
-  -  `PlaylistIndex`
-  -  `UserIndex`
+  -  `SearchDisplayComponent`
+      -  `SongIndex`
+      -  `AlbumIndex`
+      -  `ArtistIndex`
+      -  `PlaylistIndex`
+      -  `UserIndex`
