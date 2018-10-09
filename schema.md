@@ -21,7 +21,7 @@ column name       | data type | details
 ------------------|-----------|-----------------------
 `id`              | integer   | not null, primary key
 `name`            | string    | not null
-`album_id`        | integer   | not null, foreign key has an album
+`album_id`        | integer   | not null, foreign key
 
 - indexing on `album_id`
 - indexing on `artist_id`
@@ -63,8 +63,8 @@ column name | data type | details
  column name  | data type  | details
  -------------|------------|---------------
  `id`         | integer    | not null, primary key
- `song_id`    | integer    | not null
- `playlist_id`| integer    | not null
+ `song_id`    | integer    | not null, foreign_key
+ `playlist_id`| integer    | not null, foreign_key
 
  - indexing on `[:song_id, :playlist_id], unique: true`
  - indexing on `playlist_id, unique: true`
@@ -76,8 +76,8 @@ column name | data type | details
  column name  | data type  | details
  -------------|------------|---------------
  `id`         | integer    | not null, primary key
- `follower_id`| integer    | not null
- `followee_id`| integer    | not null
+ `follower_id`| integer    | not null, foreign_key
+ `followee_id`| integer    | not null, foreign_key
 
  - indexing on `[:follower_id, :followee_id], unique: true`
  - indexing on `followee_id`
@@ -90,8 +90,8 @@ column name | data type | details
 column name    | data type  | details
 ---------------|------------|---------------
 `id`           | integer    | not null, primary key
-`user_id`      | integer    | not null
-`followable_id`  | integer    | not null
+`user_id`      | integer    | not null, foreign_key
+`followable_id`  | integer    | not null, foreign_key
 `followable_type`| integer    | not null
 
 
@@ -105,8 +105,8 @@ column name    | data type  | details
 column name    | data type  | details
 ---------------|------------|---------------
 `id`           | integer    | not null, primary key
-`user_id`      | integer    | not null
-`saveable_id`  | integer    | not null
+`user_id`      | integer    | not null, foreign_key
+`saveable_id`  | integer    | not null, foreign_key
 `saveable_type`| integer    | not null
 
 
