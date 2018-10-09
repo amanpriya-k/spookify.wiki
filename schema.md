@@ -23,6 +23,7 @@ column name       | data type | details
 `name`            | string    | not null
 `album_id`        | integer   | not null, foreign key
 
+- `album_id` references the `albums` table
 - indexing on `album_id`
 - indexing on `artist_id`
 
@@ -35,6 +36,7 @@ column name       | data type | details
 `artist_id`       | integer   | not null, foreign key
 `img_url`         | string    | not null
 
+- `artist_id` references the `artists` table
 - indexing on `artist_id`
 
 ---
@@ -66,6 +68,8 @@ column name | data type | details
  `song_id`    | integer    | not null, foreign_key
  `playlist_id`| integer    | not null, foreign_key
 
+ - `song_id` references the `songs` table
+ - `playlist_id` references the `playlists` table
  - indexing on `[:song_id, :playlist_id], unique: true`
  - indexing on `playlist_id, unique: true`
 
@@ -79,6 +83,7 @@ column name | data type | details
  `follower_id`| integer    | not null, foreign_key
  `followee_id`| integer    | not null, foreign_key
 
+ - both `follower_id` and `follower_id` reference the `users` table
  - indexing on `[:follower_id, :followee_id], unique: true`
  - indexing on `followee_id`
 
@@ -94,7 +99,8 @@ column name    | data type  | details
 `followable_id`  | integer    | not null, foreign_key
 `followable_type`| integer    | not null
 
-
+- `user_id` references the `users` table
+- `followable_id` will reference either the `playlists` or `artists` tables
 - indexing on `[:user_id, :followable_id], unique: true`
 - polymorphic association for followed artists and playlists
 
@@ -109,6 +115,7 @@ column name    | data type  | details
 `saveable_id`  | integer    | not null, foreign_key
 `saveable_type`| integer    | not null
 
-
+- `user_id` references the `users` table
+- `saveable_id` will reference either the `playlists` or `artists` tables
 - indexing on `[:user_id, :saveable_id], unique: true`
 - polymorphic association for saved songs and albums
