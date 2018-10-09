@@ -11,28 +11,24 @@ A music streaming service in which you can save your favorite songs/albums, foll
 
 ### 2. Hosting on Heroku (1 day - 10/10/2018)
 
-### 3. Display Browse Page - Songs, Albums, Artists, Playlists (2 days - 10/12/2018)
+### 3. Display Browse & Library Pages & Playlist CRUD (3 days - 10/13/2018)
   - Users can toggle between seeing all songs, albums, artists & playlists
-  - Clicking on Albums or Playlists displays the songs in them
-  - Clicking on Artists displays their albums
+  - Clicking on Album/Playlists/Artists displays their songs/albums
   - Songs have the option to play them, save them, or add them to playlists (implement functionality later, but have buttons for these)
-  - Adequate styling
-  - Smooth, bug-free navigation
-  - Adequate and appropriate seeds to demonstrate the feature
-
-### 4. Saving to Library & Playlist CRUD (2 days - 10/14/2018)
-  - Users can toggle between seeing songs, albums, artists & playlists in their library
   - User can save songs, albums, tracks, or playlists to their own Library
   - Users can create Playlists and add/remove songs from them
   - Adequate styling
   - Smooth, bug-free navigation
   - Adequate and appropriate seeds to demonstrate the feature
 
-
-### 5. Search & Continuous Play (2 days - 10/16/2018)
+### 4. Search (2 days - 10/15/2018)
   - Users can search for users, songs, albums, artists, and playlists
   - They are all displayed below search bar
-  - They are all clickable and display the same way as they do in the home/library tabs- Songs play when navigating through site
+  - They are all clickable and display the same way as they do in the home/library tabs- Songs play when navigating through site  - Adequate styling
+  - Smooth, bug-free navigation
+  - Adequate and appropriate seeds to demonstrate the feature
+
+### 5. & Continuous Play (1 day - 10/16/2018)
   - Songs playing in the MusicPlayer are clickable, and so are the album and artist displayed next to the song
   - Adequate styling
   - Smooth, bug-free navigation
