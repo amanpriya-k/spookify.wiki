@@ -7,16 +7,19 @@
         id: 1,
         username: 'riya',
         email: 'riya@gmail.com',
+        imgUrl: 'image.jpg'
       },
       2: {
         id: 2,
         username: 'emma',
         email: 'emma@gmail.com',
+        imgUrl: 'image.jpg'
       },
       3: {
         id: 3,
         username: 'dan',
         email: 'dan@gmail.com',
+        imgUrl: 'image.jpg'
       }
     },
     songs {
@@ -46,35 +49,42 @@
         id: 1,
         title: 'How Will You Ynow If You Never Try?',
         artistId: 1,
+        imgUrl: 'albumImg.jpg'
       },
       2: {
         id: 2,
         title: 'Life',
         artistId: 2,
+        imgUrl: 'albumImg.jpg'
       }
     },
     artists: {
       1: {
         id: 1,
         name: 'COIN',
+        imgUrl: 'artist.jpg'
       },
       2: {
         id: 2,
         name: 'Knower',
+        imgUrl: 'artist.jpg'
       }
     },
     playlists: {
       1: {
         id: 1,
         name: 'chill music',
+        imgUrl: 'playlist.jpg'
       },
       2: {
         id: 2,
         name: 'indie stuff',
+        imgUrl: 'playlist.jpg'
       },
       3: {
         id: 3,
         name: 'my favs playlist',
+        imgUrl: 'playlist.jpg'
       }
     },
     follows: {
