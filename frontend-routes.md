@@ -31,14 +31,7 @@ The following routes, defined in App, will render the main components.
 
 - `/users/:userId`
   - `UserShow`
-
-
-- `users/:userId/following`
-  - `UserIndex`
-
-
-- `users/:userId/followedby`
-  - `UserIndex`
+    - `UserIndex` for the users following and followed users
 
 ---
 ## `browse`
