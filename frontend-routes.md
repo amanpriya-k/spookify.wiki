@@ -20,7 +20,7 @@ The following routes, defined in App, will render the main components.
   - `NewUserForm`
 - `/browse`
   - `BrowsePage`
-    - `BrowsePageNav` (search / home(browse) / library)
+    - `BrowsePageNav` (search / browse / library)
     -  `ArtistIndex`
     -  `AlbumIndex`
     -  `PlaylistIndex`
@@ -43,31 +43,18 @@ The following routes, defined in App, will render the main components.
     - `SongIndexItem`
 
 
-- `browse/artists`
+- `/browse/artists`
   - `ArtistIndex`
-
-
-- `/browse/artists/:artistId`
-  - `ArtistIndex`
-    - `ArtistIndexItem` (this is a list of albums - I think I would use `AlbumIndex` to display albums by this artist? )
+    - `ArtistIndexItem`
 
 
 - `/browse/albums/`
   -  `AlbumIndex`
-
-
-- `/browse/albums/:albumId`
-  - `AlbumIndex`
-    - `AlbumIndexItem` (this is a list of songs - I think I would use `SongIndex` to display songs in the album? )
-
+    - `AlbumIndexItem`
 
 - `/browse/playlists/`
   -  `PlaylistIndex`
-
-
-- `/browse/playlists/:playlistId`
-  - `PlaylistIndex`
-    -  `PlaylistIndexItem` (this is also a list of songs - I think I would use `SongIndex` to display songs in the playlist? )
+    - `PlaylistIndexItem`
 
 
 ---
@@ -81,35 +68,42 @@ The following routes, defined in App, will render the main components.
 
 - `/library/artists`
   - `ArtistIndex`
-
-
-- `/library/artists/:artistId`
-  - `ArtistIndex`
-    - `ArtistIndexItem` (this is a list of albums - I think I would use `AlbumIndex`? )
-
+    - `ArtistIndexItem`
 
 
 - `/library/albums/`
   -  `AlbumIndex`
-
-
-- `/library/albums/:albumId`
-  - `AlbumIndex`
-    - `AlbumIndexItem` (this is a list of songs - I think I would use `SongIndex`? )
-
+    - `AlbumIndexItem`
 
 - `/library/playlists/`
   -  `PlaylistIndex`
+    - `PlaylistIndexItem`
 
 
-- `/library/playlists/:playlistId`
-  - `PlaylistIndex`
-    -  `PlaylistIndexItem` (this is also a list of songs - I think I would use `SongIndex`? )
+---
+
+## `albums`
+
+- `/albums/:albumId`
+    - `AlbumShowContainer` (this is a list of songs - I think I would use `SongIndex`? )
+
+---
+
+## `artists`
+
+- `/artists/:artistId`
+    - `ArtistShowContainer` (this is a list of albums - I think I would use `AlbumIndex`? )
 
 
-- `/library/playlist/new`
+---
+
+## `playlists`
+
+- `/playlists/:playlistId`
+    -  `PlaylistShowContainer` (this is also a list of songs - I think I would use `SongIndex`? )
+
+- `/playlists/new`
   -  `NewPlaylistForm`
-
 
 ---
 
