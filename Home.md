@@ -1,6 +1,6 @@
 Spotify Full Stack Project!
 
-- [Live Page](placeholder)
+- [Live Page](https://spookify.herokuapp.com/#/)
 - [MVP List](mvp-list)
 - [Database Schema](schema)
 - [State Shape](state-shape)
